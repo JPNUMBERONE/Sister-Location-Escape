@@ -3,11 +3,11 @@ var timerStarted = false;
 
 var tutorialShown = false;
 
-var ambience = new Audio("images/ambience.mp3");
+var ambience = new Audio("audio/ambience.mp3");
 ambience.loop = true;
 ambience.volume = 0;
 
-var wrongsound = new Audio("images/wrong_answer.mp3");
+var wrongsound = new Audio("audio/wrong_answer.mp3");
 
 function showModal0() {
   document.getElementById("modal1").style.display = "flex";
@@ -170,7 +170,7 @@ function startFoxyTimer() {
     }, 15000);
   }, 15000);
 }
-var shock = new Audio("images/shock.mp3");
+var shock = new Audio("audio/shock.mp3");
 
 function reset() {
   if (shocksLeft > 0 && foxyStage < 4) {
