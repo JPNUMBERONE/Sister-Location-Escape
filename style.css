@@ -1,0 +1,383 @@
+/* the 100vh and 100vw set the size of the body to fill the viewport (screen) */
+body {
+  height: 100vh;
+  width: 100vw;
+  display: block;
+  margin: 0;
+  background-image: url("images/background2.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+/* this class specifies shape */
+.row {
+  height: 10%;
+  width: 100%;
+  display: flex;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  font-weight: bold;
+  color: green;
+}
+.empty-back {
+  background-image: url("images/empty.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 90% 90%;
+}
+.empty-back2 {
+  background-image: url("images/You.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 90% 90%;
+}
+.empty-back3 {
+  background-image: url("images/cant.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 90% 90%;
+}
+.row2 {
+  height: 50%;
+  width: 100%;
+  display: flex;
+}
+.toprow3 {
+  height: 50%;
+  width: 100%;
+}
+.bottomrow3 {
+  height: 50%;
+  width: 100%;
+  display: block;
+}
+.row3 {
+  display: flex;
+  height: calc(100% / 3);
+  width: 100%;
+}
+.toprow4 {
+  height: 20%;
+  width: 100%;
+  color: green;
+  font-size: 50px;
+}
+.bottomrow4 {
+  height: 30%;
+  width: 100%;
+  display: flex;
+}
+.row-space {
+  height: 3%;
+  width: 100%;
+}
+.box1 {
+  height: 100%;
+  width: 25%;
+}
+.box2 {
+  height: 100%;
+  width: 38.5%;
+}
+.box3 {
+  height: 100%;
+  width: 61.5%;
+}
+.toprow6 {
+  height: 15%;
+  width: 100%;
+}
+.middlerow6 {
+  height: 65%;
+  width: 100%;
+}
+.bottomrow6 {
+  height: 20%;
+  width: 100%;
+}
+.back-button {
+  height: 15%;
+  width: 15%;
+  position: fixed;
+  display: none;
+  top: 4%;
+  left: 2.25%;
+}
+.exit-button {
+  height: 5.5%;
+  width: 5%;
+  position: fixed;
+  top: 27.5%;
+  left: 34.5%;
+}
+.exit-button2 {
+  height: 5.5%;
+  width: 5%;
+  position: fixed;
+  top: 27%;
+  left: 34.5%;
+}
+.next-button {
+  height: 5.5%;
+  width: 5%;
+  position: fixed;
+  bottom: 19%;
+  right: 19%;
+}
+.hand-unit {
+  bottom: 41%;
+  right: 40.5%;
+  position: fixed;
+}
+.previous-button {
+  height: 5.5%;
+  width: 5%;
+  bottom: 18.625%;
+  left: 34%;
+  position: fixed;
+}
+.redo-button {
+  display: none;
+  position: fixed;
+  height: 5.5%;
+  width: 5%;
+  top: 27.5%;
+  right: 18%;
+}
+.hidden {
+  display: none;
+}
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.center-right {
+  justify-content: flex-end;
+  align-items: center;
+  display: flex;
+}
+.center-left {
+  justify-content: flex-start;
+  align-items: center;
+  display: flex;
+}
+.contain-image {
+  max-height: 90%;
+  max-width: 90%;
+}
+
+.contain-image2 {
+  max-height: 80%;
+  max-width: 100%;
+}
+.contain-image5 {
+  max-height: 25%;
+  max-width: 25%;
+}
+.stretchbar {
+  max-height: 80%;
+  width: 90%;
+}
+.get-out {
+  display: none;
+  position: fixed;
+  bottom: 15%;
+  left: 51%;
+}
+.gameOver {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 9999;
+}
+.gameOver2 {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 99999;
+}
+
+#foxyCamera img {
+  position: absolute;
+  width: 70%;
+  height: 70%;
+  top: 30;
+  left: 30;
+}
+
+#foxy {
+  z-index: 1;
+}
+
+#static {
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.25;
+}
+.click:active,
+.click:hover {
+  transform: scale(0.95);
+}
+input {
+  font-size: 40px;
+  padding: 7px 10px;
+}
+/* only the text 'input' elements */
+input[type="text"] {
+  color: white;
+  border: none;
+  width: 50%;
+  margin: 8px;
+}
+/* only the text 'submit' element */
+input[type="submit"] {
+  cursor: pointer;
+  color: #177500;
+  border-width: 0px;
+}
+.modal {
+  display: none;
+  position: fixed;
+  width: 80%;
+  height: 100%;
+  left: 10%;
+  background-image: url("images/Handunit2.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  opacity: 1;
+  z-index: 2;
+}
+.modal-body0 {
+  display: none;
+  position: fixed;
+  bottom: 21%;
+  right: 17.5%;
+  width: 50%;
+  height: 50%;
+  opacity: 1;
+  margin: 0;
+  color: green;
+  font-size: 70px;
+}
+.modal-body1 {
+  display: none;
+  position: fixed;
+  bottom: 21%;
+  right: 18%;
+  width: 50%;
+  height: 50%;
+  opacity: 1;
+  margin: 0;
+}
+.modal-body2 {
+  display: none;
+  position: fixed;
+  bottom: 19%;
+  right: 17.5%;
+  width: 50%;
+  height: 50%;
+  opacity: 1;
+  margin: 0;
+}
+
+#movingArrow {
+  position: absolute;
+  left: 0;
+  max-height: 10%;
+  max-width: 10%;
+}
+#movingArrow2 {
+  position: absolute;
+  left: 0;
+  max-height: 10%;
+  max-width: 10%;
+}
+#movingArrow3 {
+  position: absolute;
+  left: 0;
+  max-height: 10%;
+  max-width: 10%;
+}
+.modal-body3 {
+  display: none;
+  position: fixed;
+  bottom: 22%;
+  right: 17.5%;
+  width: 50%;
+  height: 50%;
+  opacity: 1;
+  margin: 0;
+}
+.modal-body4 {
+  display: none;
+  position: fixed;
+  bottom: 19%;
+  right: 17.5%;
+  width: 50%;
+  height: 50%;
+  opacity: 1;
+  margin: 0;
+}
+.modal-body5 {
+  display: none;
+  position: fixed;
+  bottom: 22%;
+  right: 17.5%;
+  width: 50%;
+  height: 50%;
+  opacity: 1;
+  margin: 0;
+  color: green;
+  font-size: 70px;
+}
+.modal-body6 {
+  display: none;
+  position: fixed;
+  bottom: 22%;
+  right: 17.5%;
+  width: 50%;
+  height: 50%;
+  opacity: 1;
+  margin: 0;
+  color: green;
+  font-size: 70px;
+}
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+
+/* these classes specify color */
+.green {
+  background-color: #177500;
+}
+.purple {
+  background-color: #4e0196;
+}
+.red {
+  background-color: #e90000;
+}
+.orange {
+  background-color: #fd5632;
+}
+.blue {
+  background-color: #0044ff;
+}
+.black {
+  background-color: #000000;
+}
+/* styles if the screen is 600px or less */
+@media only screen and (max-width: 600px) {
+}
