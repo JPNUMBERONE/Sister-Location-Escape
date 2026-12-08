@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- link the CSS file -->
+    <link rel="stylesheet" href="style.css" />
+    <title>Funtime Auditorium</title>
+      <link rel="icon" type="image/png" href="images/foxyhead.png"
+      sizes="256x256" />
+    
+  </head>
+  <body>
+    <video id="gameOver" class="gameOver" playsinline>
+      <source src="images/video/boo.mp4" type="video/mp4">
+    </video>
+    <img id="gameOver2" src="images/SLGameOver.gif" class="gameOver2" />
+    <!-- children of the body element -->
+
+    <div class="modal center-content" id="modal1" draggable = "false">
+      <div class="modal-body0 center-content "draggable = "false"  id="body0">
+        <img src="images/how.png" draggable = "false">
+        <div class="exit-button">
+          <img src="images/xbutton.png" class="click" onclick="previous0()" draggable = "false" />
+        </div>
+      </div>
+      <div class="modal-body1" id="body1" draggable = "false">
+        <div class="row2 center-content" draggable = "false">
+          <img src="images/foxytab.png" class="click" draggable = "false" onclick="foxy()" />
+        </div>
+        <div class="row2 center-content" draggable = "false">
+          <img src="images/task.png" class="click" draggable = "false" onclick="task1()" />
+        </div>
+      </div>
+      <div class="modal-body2" id="body2" draggable = "false">
+        <div class="row center-content">
+          <img src="images/arrow.png" id="movingArrow" draggable = "false" />
+        </div>
+        <div class="row center-content">
+          <img src="images/bar1.png " class="stretchbar" draggable = "false" />
+        </div>
+        <div class="row center-content">
+          <img src="images/stop.png" class="contain-image2 click" draggable = "false" id="stopBtn1" />
+        </div>
+        <div class="row center-content">
+          <img src="images/arrow.png" id="movingArrow2" draggable = "false" />
+        </div>
+        <div class="row center-content">
+          <img src="images/2bar.png" class="stretchbar" draggable = "false"/>
+        </div>
+        <div class="row center-content">
+          <img src="images/stop.png" class="contain-image2 click" draggable = "false" id="stopBtn2" />
+        </div>
+        <div class="row center-content">
+          <img src="images/arrow.png" id="movingArrow3" draggable = "false" />
+        </div>
+        <div class="row center-content">
+          <img src="images/3bar.png" class="stretchbar" draggable = "false" />
+        </div>
+        <div class="row center-content">
+          <img src="images/stop.png" class="contain-image2 click" draggable = "false" id="stopBtn3" />
+        </div>
+        <div class="next-button center-content">
+          <img
+            src="images/next2.png"
+            onclick="next()"
+            id="next1" 
+            class="hidden click" draggable = "false"
+          />
+        </div>
+        <div class="exit-button">
+          <img src="images/xbutton.png" class="click" onclick="previous()" draggable = "false" />
+        </div>
+        <div class="previous-button click">
+          <img
+            src="images/Redo.png"
+            onclick="redo()"
+            id="redoBtn"
+            class="hidden click" draggable = "false"
+          />
+        </div>
+      </div>
+      <div class="modal-body3" id="body3" draggable = "false">
+        <div class="toprow3 center-content" draggable = "false">
+          <img src="images/caeser.png" draggable = "false" />
+        </div>
+        <div class="bottomrow3">
+          <div class="row3 center-content">
+            <div class="box1 center-content">
+              <img src="images/Cipher4.png" class="contain-image" draggable = "false" />
+            </div>
+            <div class="box1 center-content">
+              <img src="images/arrow2.png" class="contain-image" draggable = "false" />
+            </div>
+            <div class="box1 empty-back2 center-content" draggable = "false">
+            </div>
+          </div>
+          <div class="row3 center-content">
+            <div class="box1 center-content">
+              <img src="images/Cipher5.png" class="contain-image" draggable = "false"/>
+            </div>
+            <div class="box1 center-content">
+              <img src="images/arrow2.png" class="contain-image" draggable = "false"/>
+            </div>
+            <div class="box1 empty-back3 center-content">
+            </div>
+          </div>
+          <div class="row3 center-content">
+            <div class="box1 center-content">
+              <img src="images/Cipher6.png" class="contain-image" draggable = "false" />
+            </div>
+            <div class="box1 center-content">
+              <img src="images/arrow2.png" class="contain-image" draggable = "false" />
+            </div>
+            <div class="box1 empty-back center-content">
+              <input type="text" id="answer1" autocomplete="off" class="black"  />
+              <input
+                type="submit"
+                id="answer1"
+                class="black  click"
+                value="&#x2714;"
+                onclick="checkInput1()" draggable = "false"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="next-button center-content">
+          <img
+            src="images/next2.png"
+            onclick="next2()"
+            id="next3"
+            class="hidden click" draggable = "false"
+          />
+        </div>
+        <div class="exit-button click">
+          <img src="images/xbutton.png" onclick="previous()" draggable = "false"/>
+        </div>
+        <div class="previous-button click">
+          <img src="images/pre.png" onclick="previous2()" draggable = "false" />
+        </div>
+      </div>
+      <div class="modal-body4" id="body4" draggable = "false">
+        <div class="toprow4 center-content" draggable = "false" id="simon">GREEN!</div>
+        <div class="bottomrow4" draggable = "false">
+          <div class="box2 center-right" draggable = "false">
+            <img src="images/green.png" id="green"class="click"  onclick="correctClick()" draggable = "false" />
+          </div>
+          <div class="box3 center-content" draggable = "false">
+            <img src="images/red.png" id="red" class="click" onclick="incorrectClick()" draggable = "false" />
+          </div>
+        </div>
+        <div class="row center-content" id="rowTimer">
+45
+        </div>
+        <div class="bottomrow4">
+          <div class="box2 center-right" draggable = "false">
+            <img
+              src="images/yellow.png"
+              id="yellow"
+              onclick="incorrectClick()"
+              class="click" draggable = "false"
+            />
+          </div>
+          <div class="box3 center-content" draggable = "false">
+            <img src="images/blue.png" id="blue" class="click" onclick="incorrectClick()" draggable = "false" />
+          </div>
+        </div>
+        <div class="next-button center-content" >
+          <img
+            src="images/check.png"
+            onclick="next3()"
+            id="next4"
+            class="hidden click" draggable = "false"
+          />
+        </div>
+        <div class="exit-button">
+          <img src="images/xbutton.png" onclick="previous()" class="click" draggable = "false" />
+        </div>
+        <div class="previous-button ">
+          <img src="images/pre.png" onclick="previous3()" class="click" draggable = "false" />
+        </div>
+        <div class="redo-button" id="redo2">
+          <img
+            src="images/Redo.png"
+            onclick="redo3()"
+            class="click" draggable = "false"
+          />
+        </div>
+      </div>
+      <div class="modal-body5 center-content" draggable = "false" id="body5">ACCESS GRANTED</div>
+      <div class="modal-body6" id="body6">
+        <div class="toprow6 center-content" draggable = "false">
+          <img src="images/3-shocks.png" id="shock" draggable = "false"/>
+        </div>
+        <div class="row-space" draggable = "false"></div>
+        <div class="middlerow6 center-content" draggable="false" id="foxyCamera" >
+          <img src="images/stage1.png" id="foxy" draggable = "false" />
+          <img id="static" src="images/static.gif" id="static" draggable = "false">
+        </div>
+        <div class="row-space" draggable = "false"></div>
+        <div class="bottomrow6 center-content" draggable = "false">
+          <img
+            src="images/shockbar.png"
+            class="contain-image2 click" draggable = "false"
+            onclick="reset()"
+          />
+        </div>
+        <div class="exit-button2">
+          <img src="images/xbutton.png" onclick="previous()" class="click" draggable = "false" />
+        </div>
+      </div>
+    </div>
+    <!--Buttons-->
+    <div class="hand-unit">
+      <img src="images/Handunit.png" onclick="showModal0()" id="hand-unit" class="click" draggable = "false" />
+    </div>
+    <div class="back-button"  id="back">
+      <img src="images/back.png" onclick="hideModal()" class="click" draggable = "false" />
+    </div>
+    <div class="get-out"  id="out">
+      <img src="images/getout.png" class="contain-image5 click" onclick="nextRoom()" draggable = "false">
+  </body>
+  <script src="script.js"></script>
+  <script src="preload.js"></script>
+</html>
