@@ -597,7 +597,7 @@ function redo3() {
   }
 }
 function nextRoom() {
-  window.location.href = "https://vz2scg.csb.app/";
+  window.location.href = "https://liyahedwards-creator.github.io/Room-4/";
 }
 var gameTimer;
 var timeLeft = 45;
